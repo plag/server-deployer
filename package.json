@@ -1,0 +1,38 @@
+{
+  "name": "surf-deployer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CLI for publishing a static game build via Surf Deployer",
+  "type": "module",
+  "bin": {
+    "surf-deployer": "dist/client/cli.js"
+  },
+  "files": [
+    "dist/client",
+    "dist/shared",
+    "surf-deployer-config.json.example"
+  ],
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "prepare": "npm run build",
+    "build": "tsc -p tsconfig.client.json",
+    "check": "tsc --noEmit",
+    "test": "node --test tests/*.test.ts",
+    "token:generate": "node server/token.ts",
+    "config:check": "node server/check.ts",
+    "start": "node server/index.ts",
+    "format": "prettier --write \"client/*.ts\" \"server/*.ts\" \"shared/*.ts\" \"tests/*.ts\"",
+    "format:check": "prettier --check \"client/*.ts\" \"server/*.ts\" \"shared/*.ts\" \"tests/*.ts\""
+  },
+  "dependencies": {
+    "yazl": "^3.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/yazl": "^3.3.0",
+    "typescript": "~5.9.3",
+    "prettier": "^3.6.0"
+  }
+}

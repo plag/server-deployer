@@ -1,0 +1,5 @@
+{
+  "server_url": "https://deploy.example.org/surf-deployer",
+  "project": "example-game",
+  "token": "<USER_TOKEN>"
+}

@@ -1,0 +1,16 @@
+node_modules/
+dist/
+*.tgz
+*.log
+*.zip
+.DS_Store
+.env*
+deploy-config.json
+vk-deploy-config.json
+surf-deployer-config.json
+*.tmp
+*.pem
+*.key
+coverage/
+__pycache__/
+.test-*/

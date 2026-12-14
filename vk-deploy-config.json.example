@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Example Game",
+    "project": "example-game",
+    "zip_url": "https://deploy.example.org/hosting-upload-files/build_example-game.zip",
+    "app_id": 12345678,
+    "access_token": "<VK_ACCESS_TOKEN>",
+    "entrypoint": "index.html",
+    "platforms": ["web", "mobile", "mvk"],
+    "environment": "dev",
+    "debug": false,
+    "queue_timeout_sec": 3600
+  }
+]

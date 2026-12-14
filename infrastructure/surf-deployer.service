@@ -1,0 +1,24 @@
+[Unit]
+Description=Surf Deployer
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=surf-deployer
+Group=surf-deployer
+WorkingDirectory=/opt/surf-deployer/current
+ExecStart=/opt/surf-deployer/node/bin/node server/index.ts
+Restart=on-failure
+RestartSec=3
+RuntimeDirectory=surf-deployer
+RuntimeDirectoryMode=0700
+UMask=0077
+PrivateTmp=yes
+ProtectSystem=full
+ProtectHome=yes
+NoNewPrivileges=yes
+SyslogIdentifier=surf-deployer
+
+[Install]
+WantedBy=multi-user.target

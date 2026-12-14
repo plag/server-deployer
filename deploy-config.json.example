@@ -1,0 +1,9 @@
+{
+  "max_upload_mb": 500,
+  "result_ttl_sec": 60,
+  "backup": {
+    "keep_versions": 5,
+    "timezone": "Europe/Moscow"
+  },
+  "users": []
+}
